@@ -1,0 +1,11 @@
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideDomain/bin/Debug/net8.0/RentARideDomain.deps.json
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideDomain/bin/Debug/net8.0/RentARideDomain.dll
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideDomain/bin/Debug/net8.0/RentARideDomain.pdb
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideDomain/obj/Debug/net8.0/RentARideDomain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideDomain/obj/Debug/net8.0/RentARideDomain.AssemblyInfoInputs.cache
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideDomain/obj/Debug/net8.0/RentARideDomain.AssemblyInfo.cs
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideDomain/obj/Debug/net8.0/RentARideDomain.csproj.CoreCompileInputs.cache
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideDomain/obj/Debug/net8.0/RentARideDomain.dll
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideDomain/obj/Debug/net8.0/refint/RentARideDomain.dll
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideDomain/obj/Debug/net8.0/RentARideDomain.pdb
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideDomain/obj/Debug/net8.0/ref/RentARideDomain.dll

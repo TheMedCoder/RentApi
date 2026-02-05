@@ -1,0 +1,17 @@
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/bin/Debug/net8.0/RentARideInfrastructure.deps.json
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/bin/Debug/net8.0/RentARideInfrastructure.dll
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/bin/Debug/net8.0/RentARideInfrastructure.pdb
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/bin/Debug/net8.0/RentARideApplication.dll
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/bin/Debug/net8.0/RentARideDomain.dll
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/bin/Debug/net8.0/RentARideApplication.pdb
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/bin/Debug/net8.0/RentARideDomain.pdb
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/obj/Debug/net8.0/RentARideInfrastructure.csproj.AssemblyReference.cache
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/obj/Debug/net8.0/RentARideInfrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/obj/Debug/net8.0/RentARideInfrastructure.AssemblyInfoInputs.cache
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/obj/Debug/net8.0/RentARideInfrastructure.AssemblyInfo.cs
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/obj/Debug/net8.0/RentARideInfrastructure.csproj.CoreCompileInputs.cache
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/obj/Debug/net8.0/RentARid.46AA108C.Up2Date
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/obj/Debug/net8.0/RentARideInfrastructure.dll
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/obj/Debug/net8.0/refint/RentARideInfrastructure.dll
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/obj/Debug/net8.0/RentARideInfrastructure.pdb
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideInfrastructure/obj/Debug/net8.0/ref/RentARideInfrastructure.dll

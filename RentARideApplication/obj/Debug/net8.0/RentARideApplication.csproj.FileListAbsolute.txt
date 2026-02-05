@@ -1,0 +1,15 @@
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/bin/Debug/net8.0/RentARideApplication.deps.json
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/bin/Debug/net8.0/RentARideApplication.dll
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/bin/Debug/net8.0/RentARideApplication.pdb
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/bin/Debug/net8.0/RentARideDomain.dll
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/bin/Debug/net8.0/RentARideDomain.pdb
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/obj/Debug/net8.0/RentARideApplication.csproj.AssemblyReference.cache
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/obj/Debug/net8.0/RentARideApplication.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/obj/Debug/net8.0/RentARideApplication.AssemblyInfoInputs.cache
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/obj/Debug/net8.0/RentARideApplication.AssemblyInfo.cs
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/obj/Debug/net8.0/RentARideApplication.csproj.CoreCompileInputs.cache
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/obj/Debug/net8.0/RentARid.6BAC63A5.Up2Date
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/obj/Debug/net8.0/RentARideApplication.dll
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/obj/Debug/net8.0/refint/RentARideApplication.dll
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/obj/Debug/net8.0/RentARideApplication.pdb
+/Users/sajjad/Desktop/CsharpAliHasan/RentApi/RentARideApplication/obj/Debug/net8.0/ref/RentARideApplication.dll
